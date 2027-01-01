@@ -1,0 +1,27 @@
+field,value,unit,notes
+trial_id,TBD,,same ID for TX and RX
+date_time,TBD,,local time and clock source
+tx_device_model,TBD,,attach manual
+rx_device_model,TBD,,attach manual
+raw_waveform_access,TBD,,required for own modulation
+computer_interface,TBD,,audio USB DAQ or vendor SDK
+tx_passband,TBD,Hz,
+rx_passband,TBD,Hz,
+sample_rate,TBD,Hz,
+input_output_level,TBD,V,from actual equipment manual
+driver_rated_power,TBD,W,
+tx_hardware_gain,TBD,,units per device
+rx_hardware_gain,TBD,,units per device
+software_peak,TBD,normalized,
+power_and_isolation,TBD,,equipment-specific
+waterproof_depth_rating,TBD,m,
+separation,TBD,m,
+tx_depth,TBD,m,
+rx_depth,TBD,m,
+sweep_range,TBD,Hz,
+sweep_duration,TBD,s,
+background_recording,TBD,,file path
+tx_waveform,TBD,,file path
+rx_recording,TBD,,file path
+clipping_detected,TBD,,yes or no
+notes,TBD,,

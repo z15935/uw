@@ -1,0 +1,38 @@
+{"session_id": "T04", "seq": 0, "audio_ms": 100.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T04", "seq": 1, "audio_ms": 200.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T04", "seq": 2, "audio_ms": 300.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T04", "seq": 3, "audio_ms": 400.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T04", "seq": 4, "audio_ms": 500.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T04", "seq": 5, "audio_ms": 600.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T04", "seq": 6, "audio_ms": 700.0, "final": false, "result": {"partial": "评论"}}
+{"session_id": "T04", "seq": 7, "audio_ms": 800.0, "final": false, "result": {"partial": "评论"}}
+{"session_id": "T04", "seq": 8, "audio_ms": 900.0, "final": false, "result": {"partial": "请 立即"}}
+{"session_id": "T04", "seq": 9, "audio_ms": 1000.0, "final": false, "result": {"partial": "请 立即"}}
+{"session_id": "T04", "seq": 10, "audio_ms": 1100.0, "final": false, "result": {"partial": "请 立即"}}
+{"session_id": "T04", "seq": 11, "audio_ms": 1200.0, "final": false, "result": {"partial": "请 立即"}}
+{"session_id": "T04", "seq": 12, "audio_ms": 1300.0, "final": false, "result": {"partial": "请 立即"}}
+{"session_id": "T04", "seq": 13, "audio_ms": 1400.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 14, "audio_ms": 1500.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 15, "audio_ms": 1600.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 16, "audio_ms": 1700.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 17, "audio_ms": 1800.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 18, "audio_ms": 1900.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 19, "audio_ms": 2000.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 20, "audio_ms": 2100.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 21, "audio_ms": 2200.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 22, "audio_ms": 2300.0, "final": false, "result": {"partial": "请 立即 资源"}}
+{"session_id": "T04", "seq": 23, "audio_ms": 2400.0, "final": false, "result": {"partial": "请 立即 资源 和"}}
+{"session_id": "T04", "seq": 24, "audio_ms": 2500.0, "final": false, "result": {"partial": "请 立即 资源 和"}}
+{"session_id": "T04", "seq": 25, "audio_ms": 2600.0, "final": false, "result": {"partial": "请 立即 资源 和"}}
+{"session_id": "T04", "seq": 26, "audio_ms": 2700.0, "final": false, "result": {"partial": "请 立即 资源 和"}}
+{"session_id": "T04", "seq": 27, "audio_ms": 2800.0, "final": false, "result": {"partial": "请 立即 资源 和 需要"}}
+{"session_id": "T04", "seq": 28, "audio_ms": 2900.0, "final": false, "result": {"partial": "请 立即 资源 和 需要"}}
+{"session_id": "T04", "seq": 29, "audio_ms": 3000.0, "final": false, "result": {"partial": "请 立即 资源 和 需要"}}
+{"session_id": "T04", "seq": 30, "audio_ms": 3100.0, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 31, "audio_ms": 3200.0, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 32, "audio_ms": 3300.0, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 33, "audio_ms": 3400.0, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 34, "audio_ms": 3500.0, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 35, "audio_ms": 3600.0, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 36, "audio_ms": 3613.5, "final": false, "result": {"partial": "请 立即 资源 和 需要 帮助"}}
+{"session_id": "T04", "seq": 36, "audio_ms": 3613.5, "final": true, "result": {"result": [{"conf": 1.0, "end": 0.42, "start": 0.09, "word": "请"}, {"conf": 1.0, "end": 0.81, "start": 0.42, "word": "立即"}, {"conf": 0.783412, "end": 1.32, "start": 0.81, "word": "资源"}, {"conf": 0.83124, "end": 1.98, "start": 1.65, "word": "和"}, {"conf": 1.0, "end": 2.4, "start": 1.98, "word": "需要"}, {"conf": 1.0, "end": 2.88, "start": 2.4, "word": "帮助"}], "text": "请 立即 资源 和 需要 帮助"}}

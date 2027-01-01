@@ -1,0 +1,33 @@
+function p = decode_packet(bytes,maxSamples)
+%DECODE_PACKET Validate packet BEFORE allocating the complete receive buffer.
+if nargin<2, maxSamples=48000*120; end
+b=reshape(uint8(bytes),1,[]);
+assert(numel(b)>=44 && numel(b)<=1064,'m03:Packet','Invalid datagram length.');
+assert(isequal(b(1:4),uint8('M03W')) && u16(b(5:6))==1, ...
+    'm03:Packet','Unrecognized packet signature/version.');
+assert(u16(b(7:8))==0 && u16(b(35:36))==0,'m03:Packet','Reserved bits must be zero.');
+assert(m03.crc32([b(1:36) b(41:end)])==u32(b(37:40)), ...
+    'm03:PacketCRC','Datagram CRC32 mismatch.');
+p=struct('session',double(u32(b(9:12))),'index',double(u32(b(13:16))), ...
+    'count',double(u32(b(17:20))),'fs',double(u32(b(21:24))), ...
+    'totalSamples',double(u32(b(25:28))),'offset',double(u32(b(29:32))), ...
+    'payloadSamples',double(u16(b(33:34))));
+assert(p.fs>=1000 && p.fs<=384000 && p.totalSamples>=1 && ...
+    p.totalSamples<=maxSamples,'m03:Packet','Invalid rate or buffer size.');
+assert(p.count>=1 && p.count<=min(p.totalSamples,100000) && ...
+    p.index>=1 && p.index<=p.count && p.payloadSamples>=1 && ...
+    p.payloadSamples<=256 && p.offset+p.payloadSamples<=p.totalSamples && ...
+    numel(b)==40+4*p.payloadSamples,'m03:Packet','Invalid sample range or chunk count.');
+payload=typecast(b(41:end),'single');
+[~,~,endian]=computer;
+if endian=='L', payload=swapbytes(payload); end
+p.samples=double(payload(:));
+assert(all(isfinite(p.samples)),'m03:Packet','Non-finite samples in payload.');
+end
+function v=u16(b)
+v=bitor(bitshift(uint16(b(1)),8),uint16(b(2)));
+end
+function v=u32(b)
+v=bitor(bitor(bitshift(uint32(b(1)),24),bitshift(uint32(b(2)),16)), ...
+    bitor(bitshift(uint32(b(3)),8),uint32(b(4))));
+end

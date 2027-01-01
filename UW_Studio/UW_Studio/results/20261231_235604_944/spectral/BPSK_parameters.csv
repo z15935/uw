@@ -1,0 +1,21 @@
+field,value,unit
+matlab_version,2024a,-
+mode,BPSK,-
+waveform_sample_rate,48000,Hz
+voice_sample_rate,8000,Hz
+carrier,12000,Hz
+symbol_rate,4000,Bd
+samples_per_symbol,12,sample/symbol
+pulse_shape,RRC,-
+rolloff,0.35,-
+peak_amplitude,0.353700962198596,normalized
+preamble,63 BPSK symbols,-
+frame_format_version,UW02-v1,-
+crc_definition,CCITT-FALSE 1021 FFFF MSB,-
+guard_interval,50,ms
+voice_codec,UW02 ADPCM2 16000 bps,-
+music_codec,"same codec, original only, unverified",-
+waveform_file,BPSK_speech.mat,-
+reference_bits_file,reference/BPSK_bits.mat,-
+frameCount,10,frames
+lastSamples,800,samples

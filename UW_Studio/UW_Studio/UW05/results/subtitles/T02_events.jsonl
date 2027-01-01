@@ -1,0 +1,7 @@
+{"session_id": "T02", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 700.0, "text": "和", "emitted_ms": 959.58}
+{"session_id": "T02", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 900.0, "text": "我是张德芬", "emitted_ms": 1269.77}
+{"session_id": "T02", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1200.0, "text": "和是张伟", "emitted_ms": 1357.25}
+{"session_id": "T02", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2100.0, "text": "和是张伟请里面", "emitted_ms": 2241.1}
+{"session_id": "T02", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2400.0, "text": "和是张伟挺李鸣鹤", "emitted_ms": 2445.23}
+{"session_id": "T02", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2600.0, "text": "和是张伟挺匿名回答", "emitted_ms": 2664.85}
+{"session_id": "T02", "type": "final", "segment_id": 0, "start_ms": 60, "end_ms": 2640, "text": "和是张伟挺匿名回答", "emitted_ms": 3329.15}

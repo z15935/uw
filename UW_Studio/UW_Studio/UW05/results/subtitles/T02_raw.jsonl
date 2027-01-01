@@ -1,0 +1,35 @@
+{"session_id": "T02", "seq": 0, "audio_ms": 100.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T02", "seq": 1, "audio_ms": 200.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T02", "seq": 2, "audio_ms": 300.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T02", "seq": 3, "audio_ms": 400.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T02", "seq": 4, "audio_ms": 500.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T02", "seq": 5, "audio_ms": 600.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T02", "seq": 6, "audio_ms": 700.0, "final": false, "result": {"partial": "和"}}
+{"session_id": "T02", "seq": 7, "audio_ms": 800.0, "final": false, "result": {"partial": "和"}}
+{"session_id": "T02", "seq": 8, "audio_ms": 900.0, "final": false, "result": {"partial": "我 是 张德芬"}}
+{"session_id": "T02", "seq": 9, "audio_ms": 1000.0, "final": false, "result": {"partial": "我 是 张德芬"}}
+{"session_id": "T02", "seq": 10, "audio_ms": 1100.0, "final": false, "result": {"partial": "我 是 张德芬"}}
+{"session_id": "T02", "seq": 11, "audio_ms": 1200.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 12, "audio_ms": 1300.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 13, "audio_ms": 1400.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 14, "audio_ms": 1500.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 15, "audio_ms": 1600.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 16, "audio_ms": 1700.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 17, "audio_ms": 1800.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 18, "audio_ms": 1900.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 19, "audio_ms": 2000.0, "final": false, "result": {"partial": "和 是 张伟"}}
+{"session_id": "T02", "seq": 20, "audio_ms": 2100.0, "final": false, "result": {"partial": "和 是 张伟 请 里面"}}
+{"session_id": "T02", "seq": 21, "audio_ms": 2200.0, "final": false, "result": {"partial": "和 是 张伟 请 里面"}}
+{"session_id": "T02", "seq": 22, "audio_ms": 2300.0, "final": false, "result": {"partial": "和 是 张伟 请 里面"}}
+{"session_id": "T02", "seq": 23, "audio_ms": 2400.0, "final": false, "result": {"partial": "和 是 张伟 挺 李鸣鹤"}}
+{"session_id": "T02", "seq": 24, "audio_ms": 2500.0, "final": false, "result": {"partial": "和 是 张伟 挺 李鸣鹤"}}
+{"session_id": "T02", "seq": 25, "audio_ms": 2600.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 26, "audio_ms": 2700.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 27, "audio_ms": 2800.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 28, "audio_ms": 2900.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 29, "audio_ms": 3000.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 30, "audio_ms": 3100.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 31, "audio_ms": 3200.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 32, "audio_ms": 3300.0, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 33, "audio_ms": 3313.625, "final": false, "result": {"partial": "和 是 张伟 挺 匿名 回答"}}
+{"session_id": "T02", "seq": 33, "audio_ms": 3313.625, "final": true, "result": {"result": [{"conf": 0.485604, "end": 0.3, "start": 0.06, "word": "和"}, {"conf": 0.691052, "end": 0.51, "start": 0.3, "word": "是"}, {"conf": 0.974854, "end": 1.05, "start": 0.510228, "word": "张伟"}, {"conf": 0.725064, "end": 1.68, "start": 1.41, "word": "挺"}, {"conf": 1.0, "end": 2.04, "start": 1.68, "word": "匿名"}, {"conf": 1.0, "end": 2.64, "start": 2.04, "word": "回答"}], "text": "和 是 张伟 挺 匿名 回答"}}

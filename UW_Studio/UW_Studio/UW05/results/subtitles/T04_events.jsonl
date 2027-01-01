@@ -1,0 +1,7 @@
+{"session_id": "T04", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 700.0, "text": "评论", "emitted_ms": 1305.06}
+{"session_id": "T04", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 900.0, "text": "请立即", "emitted_ms": 1402.1}
+{"session_id": "T04", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1400.0, "text": "请立即资源", "emitted_ms": 2126.48}
+{"session_id": "T04", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2400.0, "text": "请立即资源和", "emitted_ms": 2434.11}
+{"session_id": "T04", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2800.0, "text": "请立即资源和需要", "emitted_ms": 2824.68}
+{"session_id": "T04", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 3100.0, "text": "请立即资源和需要帮助", "emitted_ms": 3131.59}
+{"session_id": "T04", "type": "final", "segment_id": 0, "start_ms": 90, "end_ms": 2880, "text": "请立即资源和需要帮助", "emitted_ms": 3676.25}

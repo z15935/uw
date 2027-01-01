@@ -1,0 +1,20 @@
+05 接收与时间轴接口  /  UW02 v1
+
+04 → 05
+若 04 已有同步数据，将 MATLAB 路径切到 UW05 后调用
+    [F,starts] = uw05_rx(rawWave,FsWave,starts_1based,residualHz);
+    [x,T,stats] = uw05_audio(F,1,46,469);
+    audiowrite('new_session.wav',x,8000,'BitsPerSample',16);
+rawWave 为单通道实带通浮点向量，FsWave=48000。starts_1based 是原始波形首点为 1 的帧起点，不是符号判决位置。residualHz 为残余载频偏差，可为标量或逐帧向量，已补偿则传 0。上例数字 1 表示 QPSK，0 表示 BPSK。46 和 469 是本批会话的总帧数和末帧样本数。新会话须更换，不根据最后一条成功记录推断漏掉的尾帧。每次处理一个序号从 0 开始的同模式会话。
+没有 04 起点时可调用 [F,starts]=uw05_rx(rawWave,FsWave)。内置归一化相关阈值 0.88 仅用于此次离线样例。实际频偏估计、采样漂移和多径条件下的定时由 04 处理。若已做有群延时的滤波，帧首须与传给 05 的波形处于同一坐标。
+
+解调与重组
+原始模板及 121 点 RRC 来自 data/share04/preamble.mat。载波 12 kHz、符号率 4 kBd、每符号 12 点。逐帧下变频，匹配卷积后相对第 121 点抽样。以前 63 个已知符号估计复增益并校正幅相。前导和帧头共 103 个 BPSK 符号。帧头按高位优先解析模式 8 位、序号 16 位、载荷长度 16 位；载荷及 CRC 按模式判决。BPSK 负实部为 1，QPSK 按 I、Q 顺序取符号位。CRC-16/CCITT-FALSE 覆盖模式至载荷，初值 FFFF，多项式 1021，按位处理，尾帧无需补字节。联调版接收器接受正偶数长度，最大 1600 bit。
+原包没有提供 ADPCM 源码。本兼容实现依据波形载荷与参考输入推定，仅针对当前数据验证。每帧重置 q=0、step=0.01。每两位依次为符号位 b 和幅度位 h。新 q=0.9×旧 q+(1−2b)×(0.5+h)×step，输出新 q。h 为 1 时步长乘 1.7，上限 0.6；为 0 时乘 0.76，下限 1/32768。其他版本需与 02 确认，特别是过载时的限幅与状态更新。编码器复核函数仅在 verify05 中使用。
+每帧 800 点，尾帧 469 点。每个序号选择第一个 CRC 通过且长度正确的帧。被拒帧和漏检按预期序号记损失。第一次丢失时对上一有效帧从 0.65 线性衰减至 0 重放，首帧丢失或连续丢失的后续帧补静音。保留原时长，补偿块不计为接收成功。*_frames.csv 是真实样例；*_loss_test.csv 是故障注入，切勿混用。
+
+05 → 03 / 04 / 06
+统一 ID 使用 UW05_BPSK 或 UW05_QPSK。start_ms 含起点、end_ms 不含终点，原点是恢复后 PCM 第一个样本，不是水声波形时间。两份会话是同一句话的两次试验。字幕与 04 的身份时间段按同一 session_id 和重叠时长关联，未知说话人留空。
+音频文件 events 位于 results/*_audio.jsonl，每行一个 JSON。type=audio，seq 从 0 递增。file 相对该 JSONL 所在目录。offset_samples 是 0 基样本偏移，samples 是本块长度。Python 切片 pcm[offset:offset+samples]，MATLAB 使用 x(offset+(1:samples))。播放可保留补偿，识别取样时应关注 concealed 和 status。
+转写见 results/subtitles/*_events.jsonl。type=partial 的同一 session_id、segment_id 更新原临时行，final 替换该行并归档，clear 撤回临时内容。emitted_ms 为本次回放显示时刻，start_ms/end_ms 是音频位置；临时起点为暂估，定稿优先采用模型词时间。字幕完成事件可能晚于音频结束。*_raw.jsonl 保留模型词、置信度、临时输出及空返回。*.srt 导出机器定稿，reviewed.srt 仅用于本样例校对回放。
+实时集成可从 asr/subtitles.py 导入 load_model 与 Stream。在 UW05 目录启动，模型只加载一次。独立工作线程创建 st=Stream(model,session_id,on_event,on_raw)，两个回调各接收一个字典。依序调用 st.feed(pcm16le_bytes,seq)，块大小建议 800 点。序号已出现则忽略，缺块须先补偿。最后调用 st.finish()。对输入做连续两倍线性插值至 16 kHz。内置演示的原始回调不记录 emitted_ms，显示回调在输出后记录时间。各消费者请用独立队列，避免播放等待 ASR。

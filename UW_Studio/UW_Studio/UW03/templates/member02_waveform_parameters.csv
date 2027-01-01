@@ -1,0 +1,19 @@
+field,value,unit,notes
+matlab_version,TBD,,MATLAB release
+mode,TBD,,BPSK or QPSK
+waveform_sample_rate,TBD,Hz,fs for x
+voice_sample_rate,TBD,Hz,separate from waveform fs
+carrier,TBD,Hz,real passband waveform
+symbol_rate,TBD,symbol/s,
+samples_per_symbol,TBD,sample/symbol,
+pulse_shape,TBD,,RRC or actual shape
+rolloff,TBD,,if applicable
+peak_amplitude,TBD,normalized,do not silently normalize
+preamble,TBD,,reference bits and modulation
+frame_format_version,TBD,,shared with 04 and 05
+crc_definition,TBD,,polynomial initialization bit order
+guard_interval,TBD,ms,
+voice_codec,TBD,,codec and bitrate
+music_codec,TBD,,codec bitrate and reassembly
+waveform_file,TBD,,MAT with x and fs
+reference_bits_file,TBD,,knownBits and frameIds

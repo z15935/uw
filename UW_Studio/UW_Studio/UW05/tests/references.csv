@@ -1,0 +1,7 @@
+session_id,category,file,reference
+UW05_BPSK,链路合成音,results/BPSK_recovered.wav,水下通信测试，一、二、三。
+UW05_QPSK,链路合成音,results/QPSK_recovered.wav,水下通信测试，一、二、三。
+T01,数字,tests/tts0.wav,测试数字，一二三四五六。
+T02,姓名,tests/tts1.wav,我是张伟，请李明回答。
+T03,设备状态,tests/tts2.wav,设备状态正常，电量充足。
+T04,求助,tests/tts3.wav,请立即支援，我需要帮助。

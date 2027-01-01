@@ -1,0 +1,36 @@
+{"session_id": "T01", "seq": 0, "audio_ms": 100.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 1, "audio_ms": 200.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 2, "audio_ms": 300.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 3, "audio_ms": 400.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 4, "audio_ms": 500.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 5, "audio_ms": 600.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 6, "audio_ms": 700.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 7, "audio_ms": 800.0, "final": false, "result": {"partial": ""}}
+{"session_id": "T01", "seq": 8, "audio_ms": 900.0, "final": false, "result": {"partial": "测试 数据"}}
+{"session_id": "T01", "seq": 9, "audio_ms": 1000.0, "final": false, "result": {"partial": "测试 数据"}}
+{"session_id": "T01", "seq": 10, "audio_ms": 1100.0, "final": false, "result": {"partial": "测试 数据"}}
+{"session_id": "T01", "seq": 11, "audio_ms": 1200.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 12, "audio_ms": 1300.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 13, "audio_ms": 1400.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 14, "audio_ms": 1500.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 15, "audio_ms": 1600.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 16, "audio_ms": 1700.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 17, "audio_ms": 1800.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 18, "audio_ms": 1900.0, "final": false, "result": {"partial": "测试 数字 一 二"}}
+{"session_id": "T01", "seq": 19, "audio_ms": 2000.0, "final": false, "result": {"partial": "测试 数字 一 二"}}
+{"session_id": "T01", "seq": 20, "audio_ms": 2100.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 21, "audio_ms": 2200.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 22, "audio_ms": 2300.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 23, "audio_ms": 2400.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 24, "audio_ms": 2500.0, "final": false, "result": {"partial": "测试 数字"}}
+{"session_id": "T01", "seq": 25, "audio_ms": 2600.0, "final": false, "result": {"partial": "测试 数字 一二三四五"}}
+{"session_id": "T01", "seq": 26, "audio_ms": 2700.0, "final": false, "result": {"partial": "测试 数字 一二三四五"}}
+{"session_id": "T01", "seq": 27, "audio_ms": 2800.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 28, "audio_ms": 2900.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 29, "audio_ms": 3000.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 30, "audio_ms": 3100.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 31, "audio_ms": 3200.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 32, "audio_ms": 3300.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 33, "audio_ms": 3400.0, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 34, "audio_ms": 3418.625, "final": false, "result": {"partial": "测试 数字 一二三四五六七"}}
+{"session_id": "T01", "seq": 34, "audio_ms": 3418.625, "final": true, "result": {"result": [{"conf": 0.607845, "end": 0.48, "start": 0.09, "word": "测试"}, {"conf": 0.879148, "end": 1.05, "start": 0.484589, "word": "数字"}, {"conf": 0.701378, "end": 2.7, "start": 1.38, "word": "一二三四五六七"}], "text": "测试 数字 一二三四五六七"}}

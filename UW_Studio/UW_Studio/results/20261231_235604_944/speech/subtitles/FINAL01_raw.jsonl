@@ -1,0 +1,47 @@
+{"session_id": "FINAL01", "seq": 0, "audio_ms": 100.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 1, "audio_ms": 200.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 2, "audio_ms": 300.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 3, "audio_ms": 400.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 4, "audio_ms": 500.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 5, "audio_ms": 600.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 6, "audio_ms": 700.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 7, "audio_ms": 800.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 8, "audio_ms": 900.0, "final": false, "result": {"partial": "水下"}}
+{"session_id": "FINAL01", "seq": 9, "audio_ms": 1000.0, "final": false, "result": {"partial": "水下"}}
+{"session_id": "FINAL01", "seq": 10, "audio_ms": 1100.0, "final": false, "result": {"partial": "水下"}}
+{"session_id": "FINAL01", "seq": 11, "audio_ms": 1200.0, "final": false, "result": {"partial": "水下"}}
+{"session_id": "FINAL01", "seq": 12, "audio_ms": 1300.0, "final": false, "result": {"partial": "水下"}}
+{"session_id": "FINAL01", "seq": 13, "audio_ms": 1400.0, "final": false, "result": {"partial": "水下 通信"}}
+{"session_id": "FINAL01", "seq": 14, "audio_ms": 1500.0, "final": false, "result": {"partial": "水下 通信"}}
+{"session_id": "FINAL01", "seq": 15, "audio_ms": 1600.0, "final": false, "result": {"partial": "水下 通信 可"}}
+{"session_id": "FINAL01", "seq": 16, "audio_ms": 1700.0, "final": false, "result": {"partial": "水下 通信 可"}}
+{"session_id": "FINAL01", "seq": 17, "audio_ms": 1800.0, "final": false, "result": {"partial": "水下 通信 可"}}
+{"session_id": "FINAL01", "seq": 18, "audio_ms": 1900.0, "final": false, "result": {"partial": "水下 通信"}}
+{"session_id": "FINAL01", "seq": 19, "audio_ms": 2000.0, "final": false, "result": {"partial": "水下 通信"}}
+{"session_id": "FINAL01", "seq": 20, "audio_ms": 2100.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 21, "audio_ms": 2200.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 22, "audio_ms": 2300.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 23, "audio_ms": 2400.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 24, "audio_ms": 2500.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 25, "audio_ms": 2600.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 26, "audio_ms": 2700.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 27, "audio_ms": 2800.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 28, "audio_ms": 2900.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 29, "audio_ms": 3000.0, "final": false, "result": {"partial": "水下 通信 可是"}}
+{"session_id": "FINAL01", "seq": 30, "audio_ms": 3100.0, "final": true, "result": {"result": [{"conf": 0.969198, "end": 0.69, "start": 0.12, "word": "水下"}, {"conf": 0.806991, "end": 1.14, "start": 0.69, "word": "通信"}, {"conf": 0.305591, "end": 1.68, "start": 1.14, "word": "特性"}], "text": "水下 通信 特性"}}
+{"session_id": "FINAL01", "seq": 31, "audio_ms": 3200.0, "final": false, "result": {"partial": ""}}
+{"session_id": "FINAL01", "seq": 32, "audio_ms": 3300.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 33, "audio_ms": 3400.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 34, "audio_ms": 3500.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 35, "audio_ms": 3600.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 36, "audio_ms": 3700.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 37, "audio_ms": 3800.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 38, "audio_ms": 3900.0, "final": false, "result": {"partial": "而"}}
+{"session_id": "FINAL01", "seq": 39, "audio_ms": 4000.0, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 40, "audio_ms": 4100.0, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 41, "audio_ms": 4200.0, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 42, "audio_ms": 4300.0, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 43, "audio_ms": 4400.0, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 44, "audio_ms": 4500.0, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 45, "audio_ms": 4558.625, "final": false, "result": {"partial": "而 但"}}
+{"session_id": "FINAL01", "seq": 45, "audio_ms": 4558.625, "final": true, "result": {"result": [{"conf": 0.708279, "end": 3.06, "start": 2.88, "word": "而"}, {"conf": 0.577532, "end": 3.81, "start": 3.57, "word": "但"}], "text": "而 但"}}
