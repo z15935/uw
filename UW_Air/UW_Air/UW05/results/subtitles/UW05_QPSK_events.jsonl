@@ -1,0 +1,9 @@
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 900.0, "text": "水下", "emitted_ms": 1660.94}
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1400.0, "text": "水下通信", "emitted_ms": 1956.97}
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1600.0, "text": "水下通信可", "emitted_ms": 2075.12}
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1900.0, "text": "水下通信", "emitted_ms": 2238.26}
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2100.0, "text": "水下通信可是", "emitted_ms": 2275.77}
+{"session_id": "UW05_QPSK", "type": "final", "segment_id": 0, "start_ms": 120, "end_ms": 1680, "text": "水下通信特性", "emitted_ms": 3167.66}
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 1, "start_ms": 1680, "end_ms": 3300.0, "text": "而", "emitted_ms": 3418.8}
+{"session_id": "UW05_QPSK", "type": "partial", "segment_id": 1, "start_ms": 1680, "end_ms": 4000.0, "text": "而但", "emitted_ms": 4146.07}
+{"session_id": "UW05_QPSK", "type": "final", "segment_id": 1, "start_ms": 2880, "end_ms": 3810, "text": "而但", "emitted_ms": 4596.96}

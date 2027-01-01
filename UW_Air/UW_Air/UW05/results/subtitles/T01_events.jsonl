@@ -1,0 +1,7 @@
+{"session_id": "T01", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 900.0, "text": "测试数据", "emitted_ms": 1449.02}
+{"session_id": "T01", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1200.0, "text": "测试数字", "emitted_ms": 1546.93}
+{"session_id": "T01", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 1900.0, "text": "测试数字一二", "emitted_ms": 2087.23}
+{"session_id": "T01", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2100.0, "text": "测试数字", "emitted_ms": 2398.05}
+{"session_id": "T01", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2600.0, "text": "测试数字一二三四五", "emitted_ms": 2626.95}
+{"session_id": "T01", "type": "partial", "segment_id": 0, "start_ms": 0, "end_ms": 2800.0, "text": "测试数字一二三四五六七", "emitted_ms": 2873.17}
+{"session_id": "T01", "type": "final", "segment_id": 0, "start_ms": 90, "end_ms": 2700, "text": "测试数字一二三四五六七", "emitted_ms": 3446.3}

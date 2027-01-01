@@ -1,0 +1,263 @@
+{
+  "sid": "demo",
+  "rows": [
+    {
+      "sid": "demo",
+      "uid": "d0",
+      "start": 0,
+      "speaker": "一号潜水员",
+      "score": null,
+      "text": "这里是一号潜水员，已到达东侧浮标，准备检查管线。",
+      "final": 1,
+      "rate": 16000,
+      "seq": 0,
+      "size": 168006,
+      "gaps": 0,
+      "time": "00:00:00",
+      "duration": 5250
+    },
+    {
+      "sid": "demo",
+      "uid": "d1",
+      "start": 5250,
+      "speaker": "二号潜水员",
+      "score": null,
+      "text": "二号收到。我在三号浮标下方，深度八米。",
+      "final": 1,
+      "rate": 16000,
+      "seq": 0,
+      "size": 191040,
+      "gaps": 0,
+      "time": "00:00:05",
+      "duration": 5970
+    },
+    {
+      "sid": "demo",
+      "uid": "d2",
+      "start": 11220,
+      "speaker": "一号潜水员",
+      "score": null,
+      "text": "东侧管线检查完毕，未发现设备故障，无需支援。",
+      "final": 1,
+      "rate": 16000,
+      "seq": 0,
+      "size": 155044,
+      "gaps": 0,
+      "time": "00:00:11",
+      "duration": 4845
+    },
+    {
+      "sid": "demo",
+      "uid": "d3",
+      "start": 16065,
+      "speaker": "二号潜水员",
+      "score": null,
+      "text": "二号报告，照明设备故障，请求支援。",
+      "final": 1,
+      "rate": 16000,
+      "seq": 0,
+      "size": 156640,
+      "gaps": 0,
+      "time": "00:00:16",
+      "duration": 4895
+    },
+    {
+      "sid": "demo",
+      "uid": "d4",
+      "start": 20960,
+      "speaker": "一号潜水员",
+      "score": null,
+      "text": "一号收到，正在前往三号浮标，预计两分钟到达。",
+      "final": 1,
+      "rate": 16000,
+      "seq": 0,
+      "size": 154642,
+      "gaps": 0,
+      "time": "00:00:20",
+      "duration": 4833
+    }
+  ],
+  "version": 27,
+  "serial": 3,
+  "meta": {
+    "来源": "本地合成语音",
+    "身份": "演示标签",
+    "字幕": "预置定稿"
+  },
+  "alerts": [
+    {
+      "sid": "demo",
+      "uid": "d3",
+      "tags": "设备异常 · 求助",
+      "created": "2026-12-31T15:55:29",
+      "ack": "",
+      "operator": "",
+      "original": "二号报告，照明设备故障，请求支援。"
+    }
+  ],
+  "chats": [
+    {
+      "question": "谁请求支援？",
+      "answer": "发话人　二号潜水员。\n[00:00:16] 二号潜水员　二号报告，照明设备故障，请求支援。",
+      "source": "Qwen2.5 · 本地",
+      "people": [
+        "二号潜水员"
+      ],
+      "refs": [
+        "[00:00:16] 二号潜水员　二号报告，照明设备故障，请求支援。"
+      ],
+      "truncated": false,
+      "created": "2026-12-31T15:55:31"
+    },
+    {
+      "question": "他在哪里？",
+      "answer": "三号浮标",
+      "source": "Qwen2.5 · 本地",
+      "people": [
+        "二号潜水员"
+      ],
+      "refs": [
+        "[00:00:05] 二号潜水员　二号收到。我在三号浮标下方，深度八米。"
+      ],
+      "truncated": false,
+      "created": "2026-12-31T15:55:31"
+    },
+    {
+      "question": "生成摘要",
+      "answer": "任务：检查管线\n状态：已完成\n待办：前往三号浮标\n告警原话\n[00:00:16] 二号潜水员　二号报告，照明设备故障，请求支援。",
+      "source": "Qwen2.5 · 本地",
+      "people": [
+        "一号潜水员",
+        "二号潜水员"
+      ],
+      "refs": [
+        "[00:00:00] 一号潜水员　这里是一号潜水员，已到达东侧浮标，准备检查管线。",
+        "[00:00:05] 二号潜水员　二号收到。我在三号浮标下方，深度八米。",
+        "[00:00:11] 一号潜水员　东侧管线检查完毕，未发现设备故障，无需支援。",
+        "[00:00:16] 二号潜水员　二号报告，照明设备故障，请求支援。",
+        "[00:00:20] 一号潜水员　一号收到，正在前往三号浮标，预计两分钟到达。"
+      ],
+      "truncated": false,
+      "created": "2026-12-31T15:55:32"
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d0",
+        "start_ms": 0,
+        "type": "speaker",
+        "speaker": "一号潜水员"
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d0",
+        "start_ms": 0,
+        "type": "caption",
+        "text": "这里是一号潜水员，已到达东侧浮标，准备检查管线。",
+        "final": true
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d1",
+        "start_ms": 5250,
+        "type": "speaker",
+        "speaker": "二号潜水员"
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d1",
+        "start_ms": 5250,
+        "type": "caption",
+        "text": "二号收到。我在三号浮标下方，深度八米。",
+        "final": true
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d2",
+        "start_ms": 11220,
+        "type": "speaker",
+        "speaker": "一号潜水员"
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d2",
+        "start_ms": 11220,
+        "type": "caption",
+        "text": "东侧管线检查完毕，未发现设备故障，无需支援。",
+        "final": true
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d3",
+        "start_ms": 16065,
+        "type": "speaker",
+        "speaker": "二号潜水员"
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d3",
+        "start_ms": 16065,
+        "type": "caption",
+        "text": "二号报告，照明设备故障，请求支援。",
+        "final": true
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d4",
+        "start_ms": 20960,
+        "type": "speaker",
+        "speaker": "一号潜水员"
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "uid": "d4",
+        "start_ms": 20960,
+        "type": "caption",
+        "text": "一号收到，正在前往三号浮标，预计两分钟到达。",
+        "final": true
+      }
+    },
+    {
+      "time": "2026-12-31T15:55:29",
+      "event": {
+        "sid": "demo",
+        "type": "status",
+        "fields": {
+          "来源": "本地合成语音",
+          "身份": "演示标签",
+          "字幕": "预置定稿"
+        }
+      }
+    }
+  ]
+}

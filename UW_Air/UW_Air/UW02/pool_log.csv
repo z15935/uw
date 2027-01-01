@@ -1,0 +1,3 @@
+Mode,Distance_m,TxDepth_m,RxDepth_m,TxLevel,RxGain,fc_Hz,FsWave_Hz,Rs_Bd,Guard_ms,Duration_s,Sent,UniqueCRCpass,LossRate,ComparableBits,WrongBits,BER,Goodput_bps,BW99_Hz,RawFile,Notes
+BPSK,,,,,,,,,,,100,,,,,,,,,
+QPSK,,,,,,,,,,,100,,,,,,,,,
