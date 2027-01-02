@@ -10,7 +10,7 @@ main = uigridlayout(fig,[3 2],'RowHeight',{46,'1x',34},'ColumnWidth',{265,'1x'},
     'BackgroundColor',[.94 .96 .97],'Padding',[16 12 16 12]);
 titleLabel = uilabel(main,'Text','听澜   /   水声通信实验室','FontSize',23,'FontWeight','bold','FontColor',[.04 .26 .32]);
 titleLabel.Layout.Column = [1 2];
-left = uigridlayout(main,[16 1],'RowHeight',{28,32,32,32,28,32,32,32,40,26,32,32,32,32,32,'1x'},'RowSpacing',5);
+left = uigridlayout(main,[16 1],'RowHeight',{26,29,29,29,26,29,29,29,38,25,29,29,29,29,29,32},'RowSpacing',4);
 uilabel(left,'Text','发送端输入','FontWeight','bold');
 fileLabel = uilabel(left,'Text','内置合成语音  ·  4.56 秒');
 uibutton(left,'Text','导入语音或音乐','ButtonPushedFcn',@choose);
@@ -28,6 +28,7 @@ uibutton(left,'Text','声纹注册与账号管理','ButtonPushedFcn',@manage);
 uibutton(left,'Text','批量建库、校准与盲测','ButtonPushedFcn',@build);
 uibutton(left,'Text','导入授权曲库','ButtonPushedFcn',@music);
 uibutton(left,'Text','设备、扫频与 UDP 工具','ButtonPushedFcn',@(~,~) run_member03());
+uibutton(left,'Text','通信机文件收发','ButtonPushedFcn',@hardware);
 right = uigridlayout(main,[6 1],'RowHeight',{36,'1x','1x','1x',90,36});
 summary = uilabel(right,'Text','准备就绪','FontWeight','bold','FontSize',15);
 a = uiaxes(right); title(a,'输入语音');
@@ -69,6 +70,13 @@ bankStatus();
         cla(b); cla(c);
         summary.Text = '等待运行';
         lines.Value = {''};
+    end
+    function hardware(~,~)
+        try
+            modem_panel(source,mode.Value,process.Value,push.Value);
+        catch e
+            uialert(fig,e.message,'通信机文件处理失败');
+        end
     end
     function choose(~,~)
         [name,path] = uigetfile('*.wav;*.m4a;*.mp3;*.flac');

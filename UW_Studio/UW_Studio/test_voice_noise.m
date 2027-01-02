@@ -1,7 +1,7 @@
 function results = test_voice_noise(source)
 % 麦克风端多人干扰压力测试。固定模板、阈值和随机种子，不改动声纹库。
 root = studio_setup;
-if nargin==0, source = fullfile(fileparts(root),'six_sounds','m4a'); end
+if nargin==0, source = fullfile(fileparts(root),'six_sounds','m4a'); if ~isfolder(source), source=fullfile(fileparts(fileparts(root)),'six_sounds','m4a'); end end
 bank = load(fullfile(root,'UW04','speaker_templates.mat'),'users','threshold');
 rule = voice_rule(bank.threshold);
 templates = {bank.users.features};

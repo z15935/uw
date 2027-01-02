@@ -2,7 +2,7 @@ function [report,folder] = build_voices(source)
 % 01–03 注册，04–05 留作校准，06–10 只在校准完成后评估。
 root = studio_setup;
 if nargin==0
-    source = fullfile(fileparts(root),'six_sounds','m4a');
+    source = fullfile(fileparts(root),'six_sounds','m4a'); if ~isfolder(source), source=fullfile(fileparts(fileparts(root)),'six_sounds','m4a'); end
 end
 files = dir(source);
 names = strings(0,1);

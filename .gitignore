@@ -1,0 +1,14 @@
+*.key
+*.gguf
+speaker_templates.mat
+private/
+captures/
+sessions/
+asr_cache/
+six_sounds/
+*.m4a
+*.sqlite*
+*.db
+__pycache__/
+*.asv
+
